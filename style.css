@@ -1,0 +1,134 @@
+/* Import Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Serif:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* General Page Styles */
+body {
+  margin: 0;
+  font-family: 'Libertinus Serif', serif;
+  background: linear-gradient(to right, #e6f5ff, #fffff0, #ffe6f2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  position: relative;
+}
+
+/* Mascot Base */
+.mascot {
+  position: absolute;
+  top: 50%;
+  width: 280px;
+  z-index: 1;
+  animation: peek 3s infinite ease-in-out;
+}
+
+/* Mascot Variants */
+.mascot-left {
+  left: -175px;
+  transform: translateY(-50%);
+}
+
+.mascot-right {
+  right: -155px;
+  transform: translateY(-50%);
+}
+
+/* Peek Animation */
+@keyframes peek {
+  0%, 100% {
+    transform: translateY(-50%) translateX(20px);
+  }
+  50% {
+    transform: translateY(-50%) translateX(0);
+  }
+}
+
+/* Form Box */
+.form-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 350px;
+  position: relative;
+  z-index: 2;
+}
+
+.form-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: 'Lobster', cursive; /* 🔥 Fun heading font */
+  font-size: 32px;
+  color: #ff3522; /* Coral heading */
+}
+
+.form-box label {
+  display: block;
+  margin-top: 10px;
+  font-family: 'Libertinus Serif', serif;
+  font-weight: 500;
+}
+
+.form-box input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-family: 'Libertinus Serif', serif;
+  transition: border 0.3s;
+}
+
+.form-box input:focus {
+  border: 1px solid #00bfa6; /* Aqua teal focus */
+}
+
+.form-box button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 20px;
+  background: #00bfa6; /* Teal button */
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Libertinus Serif', serif; /* 🔥 Button text fun font */
+  font-size: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.form-box button:hover {
+  background: #00997f; /* Darker teal */
+}
+
+.form-box p {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+  font-family: 'Libertinus Serif', serif;
+}
+
+.form-box p a {
+  color: #ff6f61; /* Coral links */
+  text-decoration: none;
+  font-weight: bold;
+  font-family:'Libertinus Serif', serif; /* 🔥 Login link in Lobster */
+}
+
+.form-box p a:hover {
+  color: #e0524d; /* Darker coral */
+}
+
+.form-box p1 a {
+  color: #fef8f8; /* Coral links */
+  text-decoration: none;
+  font-weight: bold;
+  font-family:'Libertinus Serif', serif; /* 🔥 Login link in Lobster */
+}
+

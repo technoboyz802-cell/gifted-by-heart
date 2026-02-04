@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Occasions | Gifted by Heart</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #eef2ff, #f5e8ff);
+            min-height: 100vh;
+        }
+
+        /* ===== NAVBAR ===== */
+        .navbar {
+            background: #fffdf2;
+            padding: 15px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: 700;
+            color: #ff2f92;
+        }
+
+        .nav-links a {
+            margin: 0 18px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        .nav-links a.active {
+            color: #ff2f92;
+            font-weight: 600;
+        }
+
+        .logout-btn {
+            background: #6fd3b3;
+            color: white;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 500;
+        }
+
+        /* ===== PAGE HEADER ===== */
+        .page-header {
+            text-align: center;
+            margin: 50px 0 10px;
+        }
+
+        .page-header h1 {
+            font-size: 36px;
+            color: #2c2c2c;
+        }
+
+        .page-header p {
+            margin-top: 10px;
+            color: #666;
+            font-size: 16px;
+        }
+
+        /* ===== OCCASION CARDS ===== */
+        .occasion-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+            padding: 40px 80px 80px;
+        }
+
+        .occasion-card {
+            background: white;
+            border-radius: 18px;
+            padding: 25px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .occasion-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .occasion-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .occasion-card h3 {
+            font-size: 20px;
+            margin-bottom: 8px;
+            color: #222;
+        }
+
+        .occasion-card p {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 18px;
+        }
+
+        .explore-btn {
+            background: #ff4fa3;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="logo">Gifted by Heart 💖</div>
+
+        <div class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="#" class="active">Occasions</a>
+            <a href="profile.html">Profile</a>
+
+        </div>
+
+        <button class="logout-btn">Logout</button>
+    </div>
+
+    <!-- HEADER -->
+    <div class="page-header">
+        <h1>🎉 Occasions</h1>
+        <p>Every moment deserves a thoughtful gift 🎁</p>
+    </div>
+
+    <!-- OCCASION CARDS -->
+    <div class="occasion-container">
+
+        <div class="occasion-card">
+            <div class="occasion-icon">🎂</div>
+            <h3>Birthday</h3>
+            <p>Make birthdays unforgettable with perfect surprise gifts.</p>
+            <button class="explore-btn">Explore Gifts</button>
+        </div>
+
+        <div class="occasion-card">
+            <div class="occasion-icon">💍</div>
+            <h3>Anniversary</h3>
+            <p>Celebrate love, memories, and togetherness beautifully.</p>
+            <button class="explore-btn">Explore Gifts</button>
+        </div>
+
+        <div class="occasion-card">
+            <div class="occasion-icon">🎓</div>
+            <h3>Graduation</h3>
+            <p>Congratulate achievements with meaningful gifts.</p>
+            <button class="explore-btn">Explore Gifts</button>
+        </div>
+
+        <div class="occasion-card">
+            <div class="occasion-icon">🎄</div>
+            <h3>Festivals</h3>
+            <p>Spread joy during festivals with heartfelt surprises.</p>
+            <button class="explore-btn">Explore Gifts</button>
+        </div>
+
+        <div class="occasion-card">
+            <div class="occasion-icon">💖</div>
+            <h3>Valentine’s Day</h3>
+            <p>Express love with romantic and thoughtful gifts.</p>
+            <button class="explore-btn">Explore Gifts</button>
+        </div>
+
+        <div class="occasion-card">
+            <div class="occasion-icon">👶</div>
+            <h3>Baby Shower</h3>
+            <p>Welcome new beginnings with adorable gift ideas.</p>
+            <button class="explore-btn">Explore Gifts</button>
+        </div>
+
+        <div class="occasion-card">
+            <div class="occasion-icon">🎁</div>
+            <h3>Housewarming</h3>
+            <p>Warm wishes and thoughtful gifts for a new home.</p>
+            <button class="explore-btn">Explore Gifts</button>
+        </div>
+
+        <div class="occasion-card">
+            <div class="occasion-icon">👰🤵</div>
+            <h3>Wedding</h3>
+            <p>Elegant and memorable gifts for wedding celebrations.</p>
+            <button class="explore-btn">Explore Gifts</button>
+        </div>
+
+        <div class="occasion-card">
+            <div class="occasion-icon">👩‍👧‍👦</div>
+            <h3>Mother’s Day</h3>
+            <p>Celebrate love, care, and endless sacrifices.</p>
+            <button class="explore-btn">Explore Gifts</button>
+        </div>
+
+        <div class="occasion-card">
+            <div class="occasion-icon">👨‍👧‍👦</div>
+            <h3>Father’s Day</h3>
+            <p>Perfect gifts to say thank you, Dad.</p>
+            <button class="explore-btn">Explore Gifts</button>
+        </div>
+
+        <div class="occasion-card">
+            <div class="occasion-icon">💼</div>
+            <h3>Farewell</h3>
+            <p>Say goodbye with gratitude and warm memories.</p>
+            <button class="explore-btn">Explore Gifts</button>
+        </div>
+
+        <div class="occasion-card">
+            <div class="occasion-icon">🏆</div>
+            <h3>Achievements</h3>
+            <p>Reward success, milestones, and proud moments.</p>
+            <button class="explore-btn">Explore Gifts</button>
+        </div>
+
+        <div class="occasion-card">
+            <div class="occasion-icon">🎈</div>
+            <h3>Kids Party</h3>
+            <p>Fun, colorful, and joyful gifts for kids.</p>
+            <button class="explore-btn">Explore Gifts</button>
+        </div>
+
+        <div class="occasion-card">
+            <div class="occasion-icon">🙏</div>
+            <h3>Thank You</h3>
+            <p>Express gratitude with meaningful gift ideas.</p>
+            <button class="explore-btn">Explore Gifts</button>
+        </div>
+
+        <div class="occasion-card">
+            <div class="occasion-icon">💐</div>
+            <h3>Get Well Soon</h3>
+            <p>Send care, warmth, and positive vibes.</p>
+            <button class="explore-btn">Explore Gifts</button>
+        </div>
+
+        <div class="occasion-card">
+            <div class="occasion-icon">🌟</div>
+            <h3>Just Because</h3>
+            <p>Surprise someone without any reason at all.</p>
+            <button class="explore-btn">Explore Gifts</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

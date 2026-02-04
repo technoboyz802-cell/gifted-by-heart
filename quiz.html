@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>This or That - Gift Quiz 🎁</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-pink-50 to-purple-100 min-h-screen flex flex-col items-center justify-center font-sans">
+
+  <h1 class="text-3xl font-bold text-pink-600 mb-6">🎁 This or That - Gift Edition</h1>
+  
+  <!-- Quiz container -->
+  <div id="quiz" class="bg-white shadow-lg rounded-2xl p-6 w-96 text-center">
+    <p id="question" class="text-lg font-medium text-gray-700 mb-4">Pick one gift:</p>
+    <div class="flex gap-4 justify-center">
+      <button onclick="choose('option1')" id="btn1" class="flex-1 bg-pink-100 hover:bg-pink-200 text-pink-700 font-semibold py-3 rounded-xl shadow">
+        🍫 Chocolates
+      </button>
+      <button onclick="choose('option2')" id="btn2" class="flex-1 bg-purple-100 hover:bg-purple-200 text-purple-700 font-semibold py-3 rounded-xl shadow">
+        🌸 Flowers
+      </button>
+    </div>
+    <p id="progress" class="mt-4 text-sm text-gray-500">Question 1 of 8</p>
+  </div>
+
+  <!-- Result -->
+  <div id="result" class="hidden mt-6 bg-white shadow-lg rounded-2xl p-6 w-96 text-center">
+    <h2 class="text-xl font-bold text-gray-800 mb-2">🎉 Your Reward:</h2>
+    <p id="resultText" class="text-gray-600 mb-4"></p>
+    <button onclick="restartQuiz()" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-lg hover:bg-pink-700">Play Again</button>
+  </div>
+
+  <script>
+    const questions = [
+      { option1: "🍫 Chocolates", option2: "🌸 Flowers" },
+      { option1: "🎧 Headphones", option2: "📚 Books" },
+      { option1: "👕 Fashion", option2: "⌚ Gadgets" },
+      { option1: "🎨 Handmade Gift", option2: "💎 Luxury Gift" },
+      { option1: "🍕 Pizza Treat", option2: "🍰 Cake Treat" },
+      { option1: "🎮 Gaming Console", option2: "🏏 Sports Kit" },
+      { option1: "🖼 Photo Frame", option2: "🕯 Scented Candle" },
+      { option1: "✈️ Travel Experience", option2: "🏠 Cozy Home Decor" }
+    ];
+
+    let currentQ = 0;
+    let choice1 = 0, choice2 = 0;
+
+    function loadQuestion() {
+      if (currentQ < questions.length) {
+        document.getElementById("btn1").textContent = questions[currentQ].option1;
+        document.getElementById("btn2").textContent = questions[currentQ].option2;
+        document.getElementById("progress").textContent = `Question ${currentQ+1} of ${questions.length}`;
+      } else {
+        showResult();
+      }
+    }
+
+    function choose(option) {
+      if (option === "option1") choice1++;
+      else choice2++;
+      currentQ++;
+      loadQuestion();
+    }
+
+    function showResult() {
+      document.getElementById("quiz").classList.add("hidden");
+      document.getElementById("result").classList.remove("hidden");
+
+      let reward = "";
+      if (choice1 > choice2) {
+        reward = "🏆 You are a Sweet & Fun Gifter! 🎉 You earned the 🍭 Candy Heart Badge!";
+      } else if (choice2 > choice1) {
+        reward = "🌟 You are an Elegant & Thoughtful Gifter! 💝 You earned the 💎 Golden Star Badge!";
+      } else {
+        reward = "🎖 You’re a Balanced Gifter! ✨ You earned the 🎁 Master Gifter Badge!";
+      }
+      
+      document.getElementById("resultText").textContent = reward;
+    }
+
+    function restartQuiz() {
+      currentQ = 0; choice1 = 0; choice2 = 0;
+      document.getElementById("quiz").classList.remove("hidden");
+      document.getElementById("result").classList.add("hidden");
+      loadQuestion();
+    }
+
+    // Load first question
+    loadQuestion();
+  </script>
+</body>
+</html>

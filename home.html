@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gifted by Heart 🎁</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    
+    /* Wave animation styles */
+    .wave-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+    
+    .wave-text {
+      display: inline-block;
+      white-space: nowrap;
+    }
+    
+    .wave-text span {
+      display: inline-block;
+      animation: wave 2s ease-in-out infinite;
+    }
+    
+    .wave-text .space {
+      width: 0.3em;
+      display: inline-block;
+    }
+    
+    @keyframes wave {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-15px);
+      }
+    }
+  </style>
+</head>
+<body class="bg-[#f8f8f1] min-h-screen flex flex-col">
+
+  <!-- 🌟 Navbar -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-[#fffff0] shadow-md py-4 px-6 flex justify-between items-center">
+    <h1 class="text-3xl font-bold text-[#ff0066] logo-font">Gifted by Heart💖</h1>
+
+    <!-- Navigation Links -->
+    <nav class="hidden md:flex gap-6 text-gray-700 font-medium">
+      <a href="dashboard.html" class="hover:text-[#ff0066]">Dashboard</a>
+      <a href="wishlist.html" class="hover:text-[#ff0066]">Wishlist</a>
+      <a href="occasions.html" class="hover:text-[#ff0066]">Occasions</a>
+      <a href="profile.html" class="hover:text-[#ff0066]">Profile</a>
+    </nav>
+
+    <!-- Logout Button -->
+    <button onclick="logout()" class="bg-[#7BDCB5] text-gray-900 px-4 py-2 rounded-lg font-medium shadow hover:bg-[#5CB89A] transition">
+      Logout
+    </button>
+  </header>
+
+  <!-- Spacer -->
+  <div class="h-20"></div>
+
+  <!-- 🌟 Hero Section with Chatbot Button in Center -->
+  <section class="text-center py-16 bg-gradient-to-r from-[#e6f5ff] via-[#EADAFD] to-[#FFFFF0] rounded-b-3xl shadow-md">
+    <div class="wave-container">
+      <h2 id="greeting" class="text-4xl font-bold text-gray-800 wave-text">
+        <!-- The greeting text will be inserted here by JavaScript -->
+      </h2>
+    </div>
+    <p class="mt-4 text-lg text-gray-600">Discover thoughtful gifts for every occasion with a touch of AI ✨</p>
+    <div class="mt-6 flex justify-center">
+      <a href="http://localhost:8501" target="_blank" rel="noopener noreferrer">
+        <button class="bg-[#ffcce6] text-gray-800 font-semibold px-8 py-3 rounded-xl shadow-lg hover:bg-[#5CB89A] transition">
+          💬 Ask GiftGenie
+        </button>
+      </a>
+    </div>
+  </section>
+
+  <!-- 🌟 Quick Suggestions -->
+  <section class="px-6 py-10">
+    <h3 class="text-2xl font-semibold text-gray-800 mb-6">🌸 Top Picks</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <!-- Gift Card 1 -->
+      <div class="bg-white rounded-lg shadow-md p-3 w-80 h-110 mx-auto flex flex-col items-center hover:shadow-xl transition">
+        <div class="w-full h-56 overflow-hidden rounded-md border">
+          <img src="https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Wireless Earbuds" class="w-full h-full object-cover">
+        </div>
+        <div class="text-center mt-3">
+          <h4 class="font-semibold text-base text-gray-700">Wireless Earbuds</h4>
+          <p class="text-sm text-gray-500">Perfect for music lovers 🎶</p>
+          <button class="mt-2 bg-[#e6f3ff] text-gray-800 px-4 py-2 rounded-lg font-medium hover:bg-[#5CB89A] mx-auto block text-sm">
+            Add ❤️
+          </button>
+        </div>
+      </div>
+
+      <!-- Gift Card 2 -->
+      <!-- Polaroid Camera Card -->
+      <div class="bg-white rounded-lg shadow-md p-3 w-80 h-110 mx-auto flex flex-col items-center hover:shadow-xl transition">
+        <div class="w-full h-56 overflow-hidden rounded-md border">
+          <img src="https://images.unsplash.com/photo-1565865060056-2c5e0f34e7a8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Polaroid Camera" class="w-full h-full object-cover">
+        </div>
+        <div class="text-center mt-3">
+          <h4 class="font-semibold text-base text-gray-700">Polaroid Camera</h4>
+          <p class="text-sm text-gray-500">Fun for memories 📸</p>
+          <button class="mt-2 bg-[#e6f3ff] text-gray-800 px-4 py-2 rounded-lg font-medium hover:bg-[#5CB89A] mx-auto block text-sm">
+            Add ❤️
+          </button>
+        </div>
+      </div>
+
+      <!-- Gift Card 3 -->
+      <!-- Book Collection Card -->
+      <div class="bg-white rounded-lg shadow-md p-3 w-80 h-110 mx-auto flex flex-col items-center hover:shadow-xl transition">
+        <div class="w-full h-56 overflow-hidden rounded-md border">
+          <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Book Collection" class="w-full h-full object-cover">
+        </div>
+        <div class="text-center mt-3">
+          <h4 class="font-semibold text-base text-gray-700">Book Collection</h4>
+          <p class="text-sm text-gray-500">For avid readers 📚</p>
+          <button class="mt-2 bg-[#e6f3ff] text-gray-800 px-4 py-2 rounded-lg font-medium hover:bg-[#5CB89A] mx-auto block text-sm">
+            Add ❤️
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🌟  -->
+  <section class="px-6 py-10 bg-white rounded-3xl mx-4 shadow-md">
+    <h3 class="text-2xl font-semibold text-gray-800 mb-6">📂 Heartfelt Messages Ideas</h3>
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 text-center">
+      <div class="p-4 bg-[#FBC2C4] rounded-xl shadow hover:bg-[#F8A7AB]">"To the woman who brightens life ✨"</div>
+      <div class="p-4 bg-[#C9D6F0] rounded-xl shadow hover:bg-[#AEBEE4]">"To the dad who inspires me 💪"</div>
+      <div class="p-4 bg-[#D6F5EC] rounded-xl shadow hover:bg-[#B9EAD9]">"To my built-in best friend 👭"</div>
+      <div class="p-4 bg-[#F5E6CC] rounded-xl shadow hover:bg-[#EED9B4]">"For the brother who protects me 🛡️"</div>
+      <div class="p-4 bg-[#EADAFD] rounded-xl shadow hover:bg-[#D1BBFA]">"For my favorite person always 🌹"</div>
+      <div class="p-4 bg-[#7BDCB5] rounded-xl shadow hover:bg-[#5CB89A] text-gray-800">"To the one who completes me 💕"</div>
+    </div>
+  </section>
+
+  <!-- 🌟 Floating Chatbot Button (bottom-right) -->
+  <div class="fixed bottom-6 right-6">
+    <button class="bg-[#7BDCB5] text-gray-800 px-5 py-3 rounded-full shadow-lg hover:bg-[#5CB89A] font-medium">
+      Start Gift Quiz
+    </button>
+  </div>
+
+  <!-- 🌟 Footer -->
+  <footer class="mt-auto bg-[#fffff0] text-black text-center py-6">
+    <p>© 2025 Gifted by Heart 🎁 | Made with ❤️ for better gifting</p>
+    <div class="mt-2 flex justify-center gap-4 text-gray-400">
+      <a href="#" class="hover:text-white">About</a>
+      <a href="#" class="hover:text-white">Contact</a>
+      <a href="#" class="hover:text-white">Privacy Policy</a>
+    </div>
+  </footer>
+
+  <!-- 🌟 JS for random greeting + logout -->
+  <script>
+    const greetings = [
+      "Hi [Name] 👋, let's make gifting effortless today!",
+      "Hello [Name] 🎀, ready to find joy in every gift?",
+      "Welcome back [Name] ✨ we've got fresh gift ideas for you!",
+      "Hey [Name] 🎁, let's make someone's day special today!",
+      "Hi [Name] 💝 – Your perfect gift match is just a click away.",
+      "Genie is back, [Name] 🧞 – What wish shall we grant today?",
+      "Hey [Name]! 🎉 Let's unwrap some new surprises together.",
+      "Psst… [Name], we've been cooking up gift magic for you ✨",
+      "Good vibes only, [Name] 🎀 Time to spread smiles.",
+      "Hi [Name] 🌸 Remember, every gift is a story waiting to be told.",
+      "Welcome [Name] 🌟 Thoughtful gifts = lasting memories.",
+      "Hey [Name] 💝 A little gift can make a big difference.",
+      "Hello [Name] 🎁 Today is the perfect day to make someone happy.",
+      "Hi [Name] 🌈 Let's turn kindness into a wrapped surprise."
+    ];
+    
+    let username = localStorage.getItem("username") || "there";
+    let randomGreeting = greetings[Math.floor(Math.random() * greetings.length)];
+    randomGreeting = randomGreeting.replace("[Name]", username);
+    
+    // Create wave animation for the greeting
+    const greetingElement = document.getElementById("greeting");
+    
+    // Split the greeting into characters and wrap each in a span
+    for (let i = 0; i < randomGreeting.length; i++) {
+      const span = document.createElement("span");
+      
+      // Handle spaces with a special class
+      if (randomGreeting[i] === " ") {
+        span.className = "space";
+        span.innerHTML = "&nbsp;";
+      } else {
+        span.textContent = randomGreeting[i];
+        span.style.animationDelay = `${i * 0.05}s`;
+      }
+      
+      greetingElement.appendChild(span);
+    }
+
+    function logout() {
+      localStorage.removeItem("username");
+      window.location.href = "login.html";
+    }
+  </script>
+</body>
+</html>

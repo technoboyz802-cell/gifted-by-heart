@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gifted by Heart 🎁</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+font-family: 'Poppins','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif;
+}
+
+.wave-text span{
+display:inline-block;
+animation:wave 2s infinite;
+}
+.space{width:.3em}
+
+@keyframes wave{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-15px)}
+}
+</style>
+</head>
+
+<body class="bg-[#f8f8f1] min-h-screen flex flex-col">
+
+<header class="fixed w-full bg-[#fffff0] shadow-md py-4 px-6 flex justify-between items-center z-50">
+
+  <!-- Logo + Title -->
+  <div class="flex items-center gap-3">
+    <img src="logo.png" alt="Logo" class="h-14 w-14 object-contain">
+    <h1 class="text-3xl font-bold text-[#ff0066]">Gifted by Heart💖</h1>
+  </div>
+
+  <!-- Logout -->
+  <button onclick="logout()" class="bg-[#7BDCB5] px-4 py-2 rounded">
+    Logout
+  </button>
+
+</header>
+
+
+<div class="h-20"></div>
+
+<section class="text-center py-16 bg-gradient-to-r from-[#e6f5ff] via-[#EADAFD] to-[#FFFFF0]">
+<h2 id="greeting" class="text-4xl font-bold wave-text"></h2>
+<p class="mt-4">Discover thoughtful gifts ✨</p>
+
+<a href="http://localhost:8501" target="_blank">
+<button class="mt-5 bg-[#ffcce6] px-8 py-3 rounded-xl">Ask GiftGenie</button>
+</a>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="px-6 py-10">
+
+<h3 class="text-2xl mb-6 font-semibold">🌸 Top Picks</h3>
+
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-5">
+
+<div class="bg-white p-3 shadow rounded text-center"><img src="earbuds.png" class="h-40 w-full object-cover"><h4>Earbuds</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+<div class="bg-white p-3 shadow rounded text-center"><img src="polaroid camera.png" class="h-40 w-full object-cover"><h4>Camera</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+<div class="bg-white p-3 shadow rounded text-center"><img src="book collection.png" class="h-40 w-full object-cover"><h4>Books</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+<div class="bg-white p-3 shadow rounded text-center"><img src="perfume.png" class="h-40 w-full object-cover"><h4>Perfume</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+<div class="bg-white p-3 shadow rounded text-center"><img src="teddy.png" class="h-40 w-full object-cover"><h4>Teddy</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+
+<div class="bg-white p-3 shadow rounded text-center"><img src="watch.png" class="h-40 w-full object-cover"><h4>Watch</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+<div class="bg-white p-3 shadow rounded text-center"><img src="speaker.png" class="h-40 w-full object-cover"><h4>Speaker</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+<div class="bg-white p-3 shadow rounded text-center"><img src="lamp.png" class="h-40 w-full object-cover"><h4>Lamp</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+<div class="bg-white p-3 shadow rounded text-center"><img src="necklace.png" class="h-40 w-full object-cover"><h4>Necklace</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+<div class="bg-white p-3 shadow rounded text-center"><img src="frame.png" class="h-40 w-full object-cover"><h4>Frame</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+
+<!-- EXTRA 15 PRODUCTS -->
+
+<div class="bg-white p-3 shadow rounded text-center"><img src="headphone.png" class="h-40 w-full object-cover"><h4>Headphones</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+<div class="bg-white p-3 shadow rounded text-center"><img src="wallet.png" class="h-40 w-full object-cover"><h4>Wallet</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+<div class="bg-white p-3 shadow rounded text-center"><img src="bag.png" class="h-40 w-full object-cover"><h4>Backpack</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+<div class="bg-white p-3 shadow rounded text-center"><img src="bracelet.png" class="h-40 w-full object-cover"><h4>Bracelet</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+<div class="bg-white p-3 shadow rounded text-center"><img src="mug.png" class="h-40 w-full object-cover"><h4>Mug</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+
+<div class="bg-white p-3 shadow rounded text-center"><img src="plant.png" class="h-40 w-full object-cover"><h4>Plant</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+<div class="bg-white p-3 shadow rounded text-center"><img src="shoes.png" class="h-40 w-full object-cover"><h4>Shoes</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+<div class="bg-white p-3 shadow rounded text-center"><img src="cap.png" class="h-40 w-full object-cover"><h4>Cap</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+<div class="bg-white p-3 shadow rounded text-center"><img src="glass.png" class="h-40 w-full object-cover"><h4>Sunglasses</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+<div class="bg-white p-3 shadow rounded text-center"><img src="notebook.png" class="h-40 w-full object-cover"><h4>Notebook</h4><button class="bg-[#e6f3ff] mt-2 px-3 py-1 rounded">Add ❤️</button></div>
+
+</div>
+</section>
+
+<footer class="bg-[#fffff0] text-center py-6">
+© 2025 Gifted by Heart
+</footer>
+
+<script>
+
+const greetings=["Hi there 👋","Welcome back 🎁","Ready to gift? ✨","Hello 💝"];
+let greet=greetings[Math.floor(Math.random()*greetings.length)];
+
+const el=document.getElementById("greeting");
+
+for(let i=0;i<greet.length;i++){
+let s=document.createElement("span");
+s.textContent=greet[i];
+s.style.animationDelay=i*0.05+"s";
+el.appendChild(s);
+}
+
+function logout(){
+localStorage.clear();
+location.href="login.html";
+}
+
+</script>
+
+</body>
+</html>
